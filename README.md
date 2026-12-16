@@ -131,6 +131,20 @@ The paper formalises the sync layer of CLIVORA (240 Dart source files, 90,868 li
 <br/>
 
 <div align="center">
+  <a href="https://gitranks.com/profile/UsmanGhias"><picture><source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/user/UsmanGhias/tier.svg?theme=dark"><img src="https://gitranks.com/badge/user/UsmanGhias/tier.svg?theme=light" alt="UsmanGhias on GitRanks: tier"></picture></a>
+  <a href="https://gitranks.com/profile/UsmanGhias"><picture><source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/user/UsmanGhias/rank.svg?by=contributions&theme=dark"><img src="https://gitranks.com/badge/user/UsmanGhias/rank.svg?by=contributions&theme=light" alt="UsmanGhias on GitRanks: contributor rank"></picture></a>
+  <a href="https://gitranks.com/profile/UsmanGhias"><picture><source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/user/UsmanGhias/rank.svg?scope=country&theme=dark"><img src="https://gitranks.com/badge/user/UsmanGhias/rank.svg?scope=country&theme=light" alt="UsmanGhias on GitRanks: country rank"></picture></a>
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://gitranks.com/profile/UsmanGhias"><picture><source media="(prefers-color-scheme: dark)" srcset="https://gitranks.com/badge/user/UsmanGhias/profile-card.svg?theme=dark"><img src="https://gitranks.com/badge/user/UsmanGhias/profile-card.svg?theme=light" alt="UsmanGhias on GitRanks: profile card" width="420"></picture></a>
+</div>
+
+<br/>
+
+<div align="center">
   <a href="https://github.com/UsmanGhias">
     <img src="https://github-readme-streak-stats.herokuapp.com/?user=UsmanGhias&theme=tokyonight&hide_border=true&background=0B1120&stroke=30363D&ring=9333EA&fire=F5B800&currStreakNum=C084FC&sideNums=F0F6FC&sideLabels=9DA7B3&dates=5F6368" alt="Usman Ghias GitHub Streak Stats" />
   </a>
@@ -140,17 +154,18 @@ The paper formalises the sync layer of CLIVORA (240 Dart source files, 90,868 li
 
 **Selected Pull Requests & Contributions:**
 - [zifter/clickhouse-migrations #105](https://github.com/zifter/clickhouse-migrations/pull/105): Migrated PyPI release workflow to Trusted Publishing (OIDC).
-- [progovoy/vmn #173](https://github.com/progovoy/vmn/pull/173): Added `--base` option to `vmn show` command.
 - [cubrid-lab/sqlalchemy-cubrid #455](https://github.com/cubrid-lab/sqlalchemy-cubrid/pull/455): Fixed dialect reflection error mapping for syntax errors.
 - [ehtishammubarik/websieve #47](https://github.com/ehtishammubarik/websieve/pull/47): Preserved code block indentation during page sanitization.
 
 **Merged upstream (2026):**
-- [strelov1/freehire #3688](https://github.com/strelov1/freehire/pull/3688): Added Odoo, DuckDB, DeepSeek, DSPy, LiteLLM, SGLang and Mastra to the skills dictionary (3.3k-star job aggregator).
+- [zauberzeug/nicegui #6543](https://github.com/zauberzeug/nicegui/pull/6543): Fixed `RecursionError` when two-way binding a value to `NaN`.
+- [strelov1/freehire #3688](https://github.com/strelov1/freehire/pull/3688): Added Odoo, DuckDB, DeepSeek, DSPy, LiteLLM, SGLang and Mastra to the skills dictionary (4.0k-star job aggregator).
 - [strelov1/freehire-mcp #11](https://github.com/strelov1/freehire-mcp/pull/11): Added `profile`, `contribute` and `my_contributions` tools to the MCP server for parity with the CLI.
+- [castorini/pyserini #2799](https://github.com/castorini/pyserini/pull/2799) and [castorini/anserini #3550](https://github.com/castorini/anserini/pull/3550): Reproduced and verified onboarding lessons 1–8.
 - [cubrid-lab/sqlalchemy-cubrid #732](https://github.com/cubrid-lab/sqlalchemy-cubrid/pull/732): Removed the Python 3.10 `asyncio.TimeoutError` branch from `is_disconnect`.
 - [00200200/repro-lens #55](https://github.com/00200200/repro-lens/pull/55) and [#100](https://github.com/00200200/repro-lens/pull/100): Reproducibility rules R118 (unseeded Polars sampling) and R127 (unseeded Hugging Face dataset shuffle).
 
-**In review:** [SectorLabs/django-postgres-extra #299](https://github.com/SectorLabs/django-postgres-extra/pull/299): prune `index_together` in `PostgresModelState.render` for Django 5.1+.
+**In review:** [langfuse/langfuse #22204](https://github.com/langfuse/langfuse/pull/22204) (preserve large integers in `POST /api/public/dataset-items`), [PrefectHQ/prefect #24287](https://github.com/PrefectHQ/prefect/pull/24287) (preserve instant for aware `UNTIL` in `RRuleSchedule.to_rrule`), [pypiserver/pypiserver #758](https://github.com/pypiserver/pypiserver/pull/758) (filename validation and root containment in `add_package`), and [SectorLabs/django-postgres-extra #299](https://github.com/SectorLabs/django-postgres-extra/pull/299).
 
 ---
 
