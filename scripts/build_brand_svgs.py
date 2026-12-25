@@ -17,7 +17,7 @@ THEMES = {
 
 # Keep these figures in sync with https://usmanghias.co.uk and the Upwork overview.
 PROOF = [
-    ("6+", "Years in production"),
+    ("7+", "Years in production"),
     ("91+", "Odoo implementations"),
     ("185+", "Projects delivered"),
     ("70+", "Clients"),

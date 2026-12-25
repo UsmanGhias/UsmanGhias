@@ -17,7 +17,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/brand/proof-strip-dark.svg">
-  <img src="assets/brand/proof-strip-light.svg" width="100%" alt="6+ years in production, 91+ Odoo implementations, 185+ projects delivered, 70+ clients, clients across 25+ countries, 4 production applications">
+  <img src="assets/brand/proof-strip-light.svg" width="100%" alt="7+ years in production, 91+ Odoo implementations, 185+ projects delivered, 70+ clients, clients across 25+ countries, 4 production applications">
 </picture>
 
 # Usman Ghias
@@ -25,7 +25,7 @@
 **Lead Distributed Systems Architect & Enterprise ERP Engineer**  
 Founder & Principal Architect at [CODCrafters](https://codcrafters.org) · Remote Worldwide
 
-I design enterprise ERP systems, transaction backends, and offline-first mobile products. Over the past 6 years, I have delivered 91+ Odoo builds and 185+ total projects across Europe, the Middle East, and North America, reducing query response times by over 60% on multi-million row PostgreSQL databases.
+I design enterprise ERP systems, transaction backends, and offline-first mobile products. Over the past 7+ years, I have delivered 91+ Odoo builds and 185+ total projects across Europe, the Middle East, and North America, reducing query response times by over 60% on multi-million row PostgreSQL databases.
 
 > [!TIP]
 > **Open to Work & Available for Technical Architecture Consulting**  
