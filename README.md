@@ -165,7 +165,13 @@ The paper formalises the sync layer of CLIVORA (240 Dart source files, 90,868 li
 - [cubrid-lab/sqlalchemy-cubrid #732](https://github.com/cubrid-lab/sqlalchemy-cubrid/pull/732): Removed the Python 3.10 `asyncio.TimeoutError` branch from `is_disconnect`.
 - [00200200/repro-lens #55](https://github.com/00200200/repro-lens/pull/55) and [#100](https://github.com/00200200/repro-lens/pull/100): Reproducibility rules R118 (unseeded Polars sampling) and R127 (unseeded Hugging Face dataset shuffle).
 
-**In review:** [langfuse/langfuse #22204](https://github.com/langfuse/langfuse/pull/22204) (preserve large integers in `POST /api/public/dataset-items`), [PrefectHQ/prefect #24287](https://github.com/PrefectHQ/prefect/pull/24287) (preserve instant for aware `UNTIL` in `RRuleSchedule.to_rrule`), [pypiserver/pypiserver #758](https://github.com/pypiserver/pypiserver/pull/758) (filename validation and root containment in `add_package`), and [SectorLabs/django-postgres-extra #299](https://github.com/SectorLabs/django-postgres-extra/pull/299).
+**Open-source tools:**
+- [UsmanGhias/nextjs-odoo-starter](https://github.com/UsmanGhias/nextjs-odoo-starter): Next.js 15 App Router starter connected to Odoo 16–19 via native JSON-RPC with SSRF checks and zero custom module installs.
+- [UsmanGhias/goldlist](https://github.com/UsmanGhias/goldlist): Curated open-source developer tools directory (500+ verified tools) with automated star sync.
+- [UsmanGhias/zatca-qr](https://github.com/UsmanGhias/zatca-qr): ZATCA Phase 2 TLV QR code encoder and decoder with byte-accurate lengths.
+- [UsmanGhias/edge-outbox](https://github.com/UsmanGhias/edge-outbox): Durable edge-outbox sync engine with idempotent delivery and staged conflict handling.
+
+**In review:** [n8n-io/n8n #47808](https://github.com/n8n-io/n8n/pull/47808) (exponential-notation mantissa decimals in `smartDecimal`), [langfuse/langfuse #22204](https://github.com/langfuse/langfuse/pull/22204) (preserve large integers in `POST /api/public/dataset-items`) and [#22211](https://github.com/langfuse/langfuse/pull/22211) (preserve literal `{{...}}` in traced generation messages), [celery/celery #11312](https://github.com/celery/celery/pull/11312) (schedule hard timeout directly when lower than soft timeout), [PrefectHQ/prefect #24287](https://github.com/PrefectHQ/prefect/pull/24287) (preserve instant for aware `UNTIL` in `RRuleSchedule.to_rrule`), [pypiserver/pypiserver #758](https://github.com/pypiserver/pypiserver/pull/758) (filename validation and root containment in `add_package`), and [SectorLabs/django-postgres-extra #299](https://github.com/SectorLabs/django-postgres-extra/pull/299).
 
 ---
 
